@@ -19,6 +19,5 @@ HRP Transfer Lab supports the research programme of HRP Lab Ltd within the wider
 - [Open methods and ethics](https://github.com/HRP-Transfer-Lab/trident-g-open-methods-and-ethics) — methodological and ethical resources.
 - [IQ Mindware transfer protocol](https://github.com/HRP-Transfer-Lab/IQMindware-Transfer-Protocol) — transfer methods.
 - [Kastel Futures](https://kastelfutures.com/) — wider vision.
-- [Earlier transfer-lab technical specification](../archive/profile-before-2027-01-01.md) — historical research context; consult current project specifications for active work.
 
 Theory, simulations, prospective experiments and demonstrated effects are distinct. Publish methods, evidence and limitations with appropriate permissions and versioning. Protect participant confidentiality, collaborator rights and institutional records. Commercial applications do not determine scientific conclusions. Check individual repository licences and release status before reuse.
